@@ -1,0 +1,19 @@
+# Raw ANIMUSE exports: check WOAH/ANIMUSE terms of use before redistributing
+woah7_raw/
+
+# Pipeline outputs (regenerate by running the script)
+woah7_processed/
+sample_output/
+*.nc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
